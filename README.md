@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/meme-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/meme_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Slash Commands` `Buttons` `Memes` `Fun` `Entertainment`
 
 ## 🚀 Setup
